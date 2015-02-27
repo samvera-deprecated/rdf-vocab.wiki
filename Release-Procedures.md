@@ -1,5 +1,5 @@
 - Clone projecthydra-labs/rdf-vocab (if you haven't already)
-- Update `lib/rdf-vocab/version.rb` with the new version number
+- Update `lib/rdf-vocab/version.rb` on master with the new version number
 - Run `rake -T`, should see, e.g., for version 0.4.0:
 
 ```
