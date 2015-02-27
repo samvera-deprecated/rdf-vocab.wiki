@@ -6,6 +6,6 @@
 rake release                  # Create tag v0.4.0 and build and push rdf-vocab-0.4.0.gem to Rubygems
 ```
 
-- Run test suite
+- Run test suite as final sanity check
 - Commit (message should indicate version number change)
 - Run `rake release`
