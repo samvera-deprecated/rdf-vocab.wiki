@@ -1,5 +1,10 @@
 - Clone projecthydra-labs/rdf-vocab (if you haven't already)
 - Update `lib/rdf-vocab/version.rb` with the new version number
-- Run test suite as sanity check
-- Commit
+- Run `rake -T`, should see, e.g., for version 0.4.0:
+
+```
+rake release                  # Create tag v0.4.0 and build and push rdf-vocab-0.4.0.gem to Rubygems
+```
+
+- Commit (message should indicate version number change)
 - Run `rake release`
