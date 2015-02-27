@@ -1,3 +1,3 @@
 Welcome to the rdf-vocab wiki!
 
-[[Release procedures]]
+[[Release Procedures]]
