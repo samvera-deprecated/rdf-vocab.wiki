@@ -1,3 +1,5 @@
 - Clone projecthydra-labs/rdf-vocab (if you haven't already)
-- Update lib/rdf-vocab/version.rb with the new version number and commit
-- rake release
+- Update `lib/rdf-vocab/version.rb` with the new version number
+- Run test suite as sanity check
+- Commit
+- Run `rake release`
