@@ -1,1 +1,0 @@
-Questions moved to [issues](https://github.com/projecthydra-labs/rdf-vocab/issues?labels=question&page=1&state=open).
