@@ -1,6 +1,6 @@
 ## Vocabulary Subject Matter
 
-The rdf-vocab project has set no limits on what types of vocabularies are candidates for inclusion in the library.  We intend all our decision-making processes to reflect [Hydra Community principles](https://wiki.duraspace.org/display/hydra/Hydra+Community+Principles).
+The rdf-vocab project has set no limits on vocabularies to include in the project; each vocabulary is considered on a case-by-case basis. In making decisions about whether to expand or change the library, we intend to conduct ourselves in accordance with [Hydra Community principles](https://wiki.duraspace.org/display/hydra/Hydra+Community+Principles).
 
 ## Submission Procedures
 
