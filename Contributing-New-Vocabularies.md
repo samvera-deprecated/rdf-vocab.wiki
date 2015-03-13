@@ -22,3 +22,6 @@ $ rake vocab:acl > lib/rdf-vocab/vocab/acl.rb
 
 - Update the [Vocabularies section](https://github.com/projecthydra-labs/rdf-vocab/blob/master/README.md#vocabularies) of the README file.  Insert the new vocabulary alphabetically in the list following the existing pattern.  Provide a link to a human-readable landing page for the vocabulary (not normally the URL of the vocabulary source).
 
+**If the vocabulary class CANNOT be generated from the original source URL**
+
+TODO
