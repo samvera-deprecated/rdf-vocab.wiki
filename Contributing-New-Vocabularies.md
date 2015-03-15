@@ -4,13 +4,17 @@ The rdf-vocab project has set no limits on vocabularies to include in the projec
 
 ## Submission Procedures
 
-It is preferable to propose the submission of a new vocabulary by submitting a [pull request](https://github.com/projecthydra-labs/rdf-vocab/pulls) as opposed to creating an [issue](https://github.com/projecthydra-labs/rdf-vocab/issues).  Please review the [contributing guidelines](https://github.com/projecthydra-labs/rdf-vocab/blob/master/CONTRIBUTING.md) for more detailed procedural information and license requirements.
+It is preferable to propose the submission of a new vocabulary by submitting a [pull request](https://github.com/projecthydra-labs/rdf-vocab/pulls) rather than creating an [issue](https://github.com/projecthydra-labs/rdf-vocab/issues).  Please review the [contributing guidelines](https://github.com/projecthydra-labs/rdf-vocab/blob/master/CONTRIBUTING.md) for more detailed procedural information and license requirements.
 
 ## Things You Should Do
 
 **If the vocabulary class can successfully be generated from the original source URL**
 
-- Add a section to the [configuration file](https://github.com/projecthydra-labs/rdf-vocab/blob/master/lib/rdf-vocab/config/vocab.yml) following the example(s) in the comments.  Please insert the new entry alphabetically by key. In order to confirm that the configuration entry is correct, confirm that there is rake task for generating the vocabulary (run `rake -T vocab:`).
+- Add a section to the [configuration file](https://github.com/projecthydra-labs/rdf-vocab/blob/master/lib/rdf-vocab/config/vocab.yml) following the example(s) in the comments.  Please insert the new entry alphabetically by key. Confirm that the configuration entry is correct by checking for the presence of a rake task for generating the vocabulary:
+
+```sh
+$ rake -T vocab:
+```
 
 - If the vocabulary class has not already been generated, run the rake task to generate the vocab and save the output to a file (use Ruby conventions in choosing the file name):
 
